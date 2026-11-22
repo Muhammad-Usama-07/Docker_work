@@ -1,6 +1,5 @@
 # Docker_work
 
-
 Build aur Run Flask App:
 
 docker build -t my-flask-app:v1 .
