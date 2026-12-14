@@ -9,4 +9,5 @@ Open the browser the see the app
 http://localhost:8080
 
 model deployment 
+fast api
 
